@@ -42,9 +42,15 @@ To use it on a phone, put the contents of `app/` on any web host. Run this way, 
 
 `drive.js`, `shots.js` and `sync.js` need [Playwright](https://playwright.dev) with Chromium, and the preview server running.
 
-## Credits and licences
+## Licence
 
-This app includes other people's work, under their own licences:
+Copyright (C) 2026 chrisrochelle80-lab
+
+The app and its tools are free software: you can use, change and share them under the [GNU General Public License, version 3](LICENSE). They come with no warranty.
+
+## Credits
+
+This app includes other people's work, which stays under its own licences:
 
 | What | Made by | Licence |
 | --- | --- | --- |
